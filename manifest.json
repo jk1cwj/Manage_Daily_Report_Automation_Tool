@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Manage 勤怠入力自動化ツール",
+  "version": "3.1",
+  "description": "manage勤怠管理の時間や工種を自動連動させる",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://manage.ozo-cloud.jp/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
